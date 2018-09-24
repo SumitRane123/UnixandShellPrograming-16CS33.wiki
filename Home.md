@@ -5,4 +5,6 @@ red, short for "restricted ed", is a version of ed which carries restrictions ab
 
 **COMMAND OUTPUT EXPLAINATION**: After the input of the command it has gone into restricted file editor mode.
 
+![](https://raw.githubusercontent.com/SumitRane123/UnixandShellPrograming-16CS33-/master/red.PNG)
+
 
